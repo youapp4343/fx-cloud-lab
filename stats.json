@@ -1,8 +1,8 @@
 {
- "trials": 242303,
- "errors": 1213,
- "passed_train": 6227,
- "passed_confirm": 1950,
+ "trials": 246592,
+ "errors": 1233,
+ "passed_train": 6342,
+ "passed_confirm": 1988,
  "runs": [
   {
    "at": "2026-10-10 15:16",
@@ -268,6 +268,11 @@
    "at": "2026-11-30 00:39",
    "trials": 5189,
    "holdout": 30
+  },
+  {
+   "at": "2026-12-01 08:55",
+   "trials": 4309,
+   "holdout": 38
   }
  ],
  "cost_model": "tt_hourly_v3",
@@ -301,5 +306,5 @@
    "updated": "2026-10-10 09:48"
   }
  ],
- "updated": "2026-11-30 00:39"
+ "updated": "2026-12-01 08:55"
 }
