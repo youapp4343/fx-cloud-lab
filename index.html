@@ -11,11 +11,11 @@ table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,t
 th:first-child,td:first-child,td:last-child,th:last-child{text-align:left}td:last-child{white-space:normal;min-width:220px}
 th{color:var(--mut);font-weight:600}small{color:var(--mut)}.ok{color:var(--ok);font-weight:700}.ng{color:var(--ng)}
 </style></head><body>
-<h1>FX Cloud Lab</h1><p>最終更新 2026-12-06 00:27 UTC</p>
-<div class="kpis"><div class="kpi"><b>267,805</b><span>総試行</span></div><div class="kpi"><b>6,863</b><span>train通過</span></div><div class="kpi"><b>2,146</b><span>confirm通過</span></div><div class="kpi"><b>0</b><span>生存</span></div></div>
+<h1>FX Cloud Lab</h1><p>最終更新 2026-12-07 00:36 UTC</p>
+<div class="kpis"><div class="kpi"><b>273,497</b><span>総試行</span></div><div class="kpi"><b>6,995</b><span>train通過</span></div><div class="kpi"><b>2,185</b><span>confirm通過</span></div><div class="kpi"><b>0</b><span>生存</span></div></div>
 <h2>前向き検証(凍結した候補)</h2>
 <p>2026-10-11 に、探索上位 11 件から機械的な基準で 5 件を選んで中身を固定した。
-2026-10-11 00:00 UTC 以降に建てたトレードだけで判定する。更新 2026-12-06 00:07 UTC</p>
+2026-10-11 00:00 UTC 以降に建てたトレードだけで判定する。更新 2026-12-07 00:16 UTC</p>
 <div class="scroll"><table><tr><th>候補</th><th>判定</th><th>前向きn</th><th>PF</th><th>合計pips</th><th>次の判定</th><th>検定の履歴</th><th>凍結時のholdout</th><th>内容</th></tr><tr><td><b>W01 gmma_stack</b><br><small>XAUUSD H1 ny13_21</small></td><td><span class="">継続</span></td><td>7</td><td>1.67</td><td>805</td><td>30件</td><td>-</td><td>398件 PF 1.33</td><td><small></small></td></tr><tr><td><b>W02 tv3_276_st_ensemble</b><br><small>USDJPY H1 asia0_8</small></td><td><span class="">継続</span></td><td>7</td><td>0.68</td><td>-36</td><td>30件</td><td>-</td><td>125件 PF 1.72</td><td><small></small></td></tr><tr><td><b>W03 cat2_rsi_reentry_114</b><br><small>XAUUSD H1 asia0_8</small></td><td><span class="">継続</span></td><td>1</td><td>0.00</td><td>-539</td><td>30件</td><td>-</td><td>76件 PF 2.06</td><td><small></small></td></tr><tr><td><b>W04 gen</b><br><small>XAUUSD H4 all</small></td><td><span class="">継続</span></td><td>0</td><td>-</td><td>0</td><td>30件</td><td>-</td><td>107件 PF 1.60</td><td><small>LONG if don_pos_120&gt;0.92487(q90); SL 125.1 TP 187.6 hold 32</small></td></tr><tr><td><b>W05 tv3s_270_fractal_grid</b><br><small>EURJPY H1 all</small></td><td><span class="">継続</span></td><td>0</td><td>-</td><td>0</td><td>30件</td><td>-</td><td>42件 PF 2.35</td><td><small></small></td></tr></table></div>
 <ul><li>合格: いずれかのチェックポイントで、先頭N件の片側t検定 p &lt;= 0.00667 かつ合計pips&gt;0</li><li>不合格: 100件に達しても合格しなければ不合格</li>
 <li>Bonferroni(候補数×チェックポイント数)。判定は固定件数の先頭N件のみで行う。全体の誤検出率 0.1</li></ul>
@@ -35,4 +35,4 @@ th{color:var(--mut);font-weight:600}small{color:var(--mut)}.ok{color:var(--ok);f
 実測が無い銘柄(USDCHF・USDCAD・NZDUSD・EURGBP)は実測銘柄の時間帯別の拡大幅を足して推定。スワップ・約定拒否は未反映</li>
 <li>売りポジションのSLがスプレッド拡大だけで刈られる効果は未反映(ロールオーバーをまたぐ売りは実際より良く見える)</li>
 <li>表示値はすべてholdoutの値。ここの「生存」は実運用可を意味しない。次段はブローカー実ティックでの再検証とデモ運用</li>
-</ul><h2>直近の実行</h2><ul><li>2026-12-06 00:27 UTC — 5,697試行, holdout到達 45</li><li>2026-12-05 01:22 UTC — 5,379試行, holdout到達 39</li><li>2026-12-03 19:53 UTC — 5,269試行, holdout到達 34</li><li>2026-12-02 15:30 UTC — 4,975試行, holdout到達 40</li><li>2026-12-01 08:55 UTC — 4,309試行, holdout到達 38</li><li>2026-11-30 00:39 UTC — 5,189試行, holdout到達 30</li><li>2026-11-29 00:03 UTC — 5,883試行, holdout到達 44</li><li>2026-11-28 01:49 UTC — 4,820試行, holdout到達 32</li><li>2026-11-27 02:07 UTC — 4,775試行, holdout到達 36</li><li>2026-11-26 02:09 UTC — 5,337試行, holdout到達 32</li></ul></body></html>
+</ul><h2>直近の実行</h2><ul><li>2026-12-07 00:36 UTC — 5,725試行, holdout到達 39</li><li>2026-12-06 00:27 UTC — 5,697試行, holdout到達 45</li><li>2026-12-05 01:22 UTC — 5,379試行, holdout到達 39</li><li>2026-12-03 19:53 UTC — 5,269試行, holdout到達 34</li><li>2026-12-02 15:30 UTC — 4,975試行, holdout到達 40</li><li>2026-12-01 08:55 UTC — 4,309試行, holdout到達 38</li><li>2026-11-30 00:39 UTC — 5,189試行, holdout到達 30</li><li>2026-11-29 00:03 UTC — 5,883試行, holdout到達 44</li><li>2026-11-28 01:49 UTC — 4,820試行, holdout到達 32</li><li>2026-11-27 02:07 UTC — 4,775試行, holdout到達 36</li></ul></body></html>
